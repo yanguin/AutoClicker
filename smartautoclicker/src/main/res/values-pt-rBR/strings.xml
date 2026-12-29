@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2023 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<resources>
+
+    <string name="accessibility_service_description">Este aplicativo precisa deste serviço para injetar os cliques que você
+        criou em outros aplicativos assim que as condições forem detectadas.\n\nNenhum dado será coletado deste
+        aplicativo. Sinta-se à vontade para visitar nosso github, o código é open source!</string>
+
+    <!--
+      - Text for menu items.
+      - Should be short and concise.
+      -->
+
+    <!--
+      - Toast messages.
+      - Can be pretty long (2 lines).
+      -->
+    <string name="toast_denied_foreground_permission">Permissão de serviço em primeiro plano negada pelo usuário</string>
+
+    <string name="dialog_title_discard_changes">Descartar alterações?</string>
+    <string name="dialog_message_discard_changes_scenario_switch">O cenário em edição tem alterações não salvas. Elas serão perdidas se você abrir a lista de cenários.</string>
+    <string name="dialog_button_discard">Descartar</string>
+
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2023 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<resources>
+
+    <string name="accessibility_service_description">Ứng dụng này cần dịch vụ này để đưa các nhấp chuột bạn đã tạo vào các ứng dụng khác sau khi phát hiện được các điều kiện.\n\nKhông có dữ liệu sẽ được thu thập từ ứng dụng này. Vui lòng truy cập github của chúng tôi, mã là nguồn mở!</string>
+    <string name="toast_denied_foreground_permission">Người dùng bị từ chối quyền sử dụng dịch vụ trên nền trước</string>
+
+    <string name="dialog_title_discard_changes">Bỏ các thay đổi?</string>
+    <string name="dialog_message_discard_changes_scenario_switch">Kịch bản đang chỉnh sửa có thay đổi chưa lưu. Các thay đổi này sẽ bị mất nếu bạn mở danh sách kịch bản.</string>
+    <string name="dialog_button_discard">Bỏ</string>
+
+</resources>

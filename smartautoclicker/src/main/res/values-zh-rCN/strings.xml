@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2023 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<resources>
+
+    <string name="accessibility_service_description">本应用需要此服务，以便在检测到条件后，将您创建的点击操作注入其他应用。\n\n本应用不会收集任何数据。欢迎访问我们的 GitHub 仓库，代码为开源。</string>
+
+
+    <string name="toast_denied_foreground_permission">用户已拒绝前台服务权限</string>
+
+    <string name="dialog_title_discard_changes">放弃更改？</string>
+    <string name="dialog_message_discard_changes_scenario_switch">正在编辑的场景有未保存的更改。如果打开场景列表，这些更改将会丢失。</string>
+    <string name="dialog_button_discard">放弃</string>
+
+</resources>

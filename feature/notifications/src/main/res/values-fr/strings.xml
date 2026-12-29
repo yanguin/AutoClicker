@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2024 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<resources>
+
+    <string name="notification_title">Scénario : %1$s</string>
+    <string name="notification_message">Appuyez pour changer le scénario</string>
+    <string name="notification_button_play">Démarrer</string>
+    <string name="notification_button_pause">Pause</string>
+    <string name="notification_button_show">Afficher</string>
+    <string name="notification_button_hide">Masquer</string>
+    <string name="notification_button_stop">Arrêter</string>
+    <string name="notification_button_scenarios">Scénarios</string>
+
+    <string name="notification_status_stopped">Arrêté</string>
+    <string name="notification_status_running">En cours</string>
+
+    <string name="notification_content_desc_play">Démarrer</string>
+    <string name="notification_content_desc_pause">Pause</string>
+    <string name="notification_content_desc_show">Afficher le menu</string>
+    <string name="notification_content_desc_hide">Masquer le menu</string>
+    <string name="notification_content_desc_scenarios">Ouvrir la liste des scénarios</string>
+    <string name="notification_content_desc_stop">Arrêter le scénario et fermer la superposition</string>
+
+</resources>

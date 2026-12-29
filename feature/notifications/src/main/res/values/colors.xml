@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2024 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<resources>
+    <color name="notification_text_primary">@color/ds_on_surface</color>
+    <color name="notification_text_secondary">@color/ds_on_surface_variant</color>
+    <color name="notification_accent">@color/ds_primary</color>
+    <color name="notification_on_accent">@color/ds_on_primary</color>
+    <color name="notification_tonal_container">@color/ds_secondary_container</color>
+    <color name="notification_tonal_content">@color/ds_on_secondary_container</color>
+    <color name="notification_error_container">@color/ds_error_container</color>
+    <color name="notification_error_content">@color/ds_on_error_container</color>
+    <color name="notification_status_stopped">@color/ds_outline</color>
+    <color name="notification_status_running">#00A37A</color>
+    <color name="notification_ripple">#1F000000</color>
+</resources>

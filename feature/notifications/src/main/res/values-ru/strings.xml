@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2024 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<resources>
+
+    <string name="notification_title">Сценарий: %1$s</string>
+    <string name="notification_message">Нажмите, чтобы изменить сценарий</string>
+    <string name="notification_button_play">Запустить</string>
+    <string name="notification_button_pause">Пауза</string>
+    <string name="notification_button_show">Показать</string>
+    <string name="notification_button_hide">Скрыть</string>
+    <string name="notification_button_stop">Стоп</string>
+    <string name="notification_button_scenarios">Сценарии</string>
+
+    <string name="notification_status_stopped">Остановлен</string>
+    <string name="notification_status_running">Запущен</string>
+
+    <string name="notification_content_desc_play">Запустить</string>
+    <string name="notification_content_desc_pause">Пауза</string>
+    <string name="notification_content_desc_show">Показать меню</string>
+    <string name="notification_content_desc_hide">Скрыть меню</string>
+    <string name="notification_content_desc_scenarios">Открыть список сценариев</string>
+    <string name="notification_content_desc_stop">Остановить сценарий и закрыть наложение</string>
+
+</resources>

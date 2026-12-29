@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2023 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<resources>
+
+    <string name="accessibility_service_description">Ця програма потребує цю службу для впровадження натискань, які ви
+        створили, в інші програми після виявлення умов.\n\nЗ цієї програми не буде зібрано жодних даних. Не соромтеся відвідати наш github, код має відкрите джерело!</string>
+
+    <!--
+      - Text for menu items.
+      - Should be short and concise.
+      -->
+
+    <!--
+      - Toast messages.
+      - Can be pretty long (2 lines).
+      -->
+    <string name="toast_denied_foreground_permission">Користувач відхилив дозвіл на службу переднього плану</string>
+
+    <string name="dialog_title_discard_changes">Відкинути зміни?</string>
+    <string name="dialog_message_discard_changes_scenario_switch">У сценарії, що редагується, є незбережені зміни. Їх буде втрачено, якщо відкрити список сценаріїв.</string>
+    <string name="dialog_button_discard">Відкинути</string>
+
+</resources>

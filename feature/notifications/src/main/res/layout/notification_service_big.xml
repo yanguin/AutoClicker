@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2024 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<!--
+  Sizes are literal values on purpose: this layout is inflated by the system UI process, and some
+  devices (Huawei on Android 12) fail to resolve @dimen references for the layout params there,
+  making the notification inflation crash the app with a RemoteServiceException.
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="12dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/text_scenario_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/notification_text_primary"
+                android:maxLines="1"
+                android:ellipsize="end"
+                tools:text="My cool scenario name" />
+
+            <TextView
+                android:id="@+id/text_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center_vertical"
+                android:drawableStart="@drawable/ic_notification_status_dot_stopped"
+                android:drawablePadding="6dp"
+                android:textSize="14sp"
+                android:textColor="@color/notification_text_secondary"
+                android:maxLines="1"
+                android:ellipsize="end"
+                tools:ignore="UseCompatTextViewDrawableXml"
+                tools:text="Stopped" />
+
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/button_play_pause"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:padding="16dp"
+            android:background="@drawable/background_play_large"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_notification_play_arrow"
+            tools:ignore="ContentDescription" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="16dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/button_show_hide"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:paddingHorizontal="8dp"
+            android:background="@drawable/background_pill_tonal"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/image_show_hide"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:scaleType="fitCenter"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_notification_visible_off"
+                tools:ignore="ContentDescription" />
+
+            <TextView
+                android:id="@+id/text_show_hide"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:textSize="12sp"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/notification_tonal_content"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:importantForAccessibility="no"
+                android:text="@string/notification_button_hide" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/button_scenarios"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:paddingHorizontal="8dp"
+            android:background="@drawable/background_pill_tonal"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/image_scenarios"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:scaleType="fitCenter"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_notification_scenarios"
+                tools:ignore="ContentDescription" />
+
+            <TextView
+                android:id="@+id/text_scenarios"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:textSize="12sp"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/notification_tonal_content"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:importantForAccessibility="no"
+                android:text="@string/notification_button_scenarios" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/button_stop"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:paddingHorizontal="8dp"
+            android:background="@drawable/background_pill_error"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:scaleType="fitCenter"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_notification_stop_error"
+                tools:ignore="ContentDescription" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:textSize="12sp"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/notification_error_content"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:importantForAccessibility="no"
+                android:text="@string/notification_button_stop" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

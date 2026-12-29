@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+* Copyright (C) 2026 Kevin Buzeau
+*
+* This program is free software: you can redistribute it and/or modify
+* it under the terms of the GNU General Public License as published by
+* the Free Software Foundation, either version 3 of the License, or
+* (at your option) any later version.
+*
+* This program is distributed in the hope that it will be useful,
+* but WITHOUT ANY WARRANTY; without even the implied warranty of
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+* GNU General Public License for more details.
+*
+* You should have received a copy of the GNU General Public License
+* along with this program.  If not, see <http://www.gnu.org/licenses/>.
+-->
+<resources>
+
+    <!-- Two still targets, click on whichever appears first tutorial -->
+    <string name="item_title_tutorial_combine_conditions_operator_or">條件運算子 OR</string>
+    <string name="item_desc_tutorial_combine_conditions_operator_or">使用 OR 運算子點擊第一個出現在螢幕上的目標</string>
+    <string name="message_game_tutorial_combine_conditions_operator_or">一旦有目標出現在螢幕上就立即點擊</string>
+
+    <string name="message_tutorial_combine_conditions_operator_or_step_1">新挑戰！螢幕上可能出現兩個目標。紅色目標值 2 分，藍色目標值 1 分，所以要盡快點擊出現的那個。
+        \n\n啟動遊戲，看看你能發揮多好。</string>
+
+    <string name="message_tutorial_combine_conditions_operator_or_step_2">手動操作太難跟上節奏，所以讓我們使用 Klick\'r。
+        \n\n開啟情境設定選單，建立一個新的螢幕事件，並開始為遊戲目標新增條件。</string>
+
+    <string name="message_tutorial_combine_conditions_operator_or_step_3">每個目標需要一個條件。先從藍色目標開始。
+        \n\n建立一個新的圖像條件並擷取藍色目標。</string>
+
+    <string name="message_tutorial_combine_conditions_operator_or_step_4">此條件應在藍色目標可見時觸發，因此預設設定完全正確。儲存此條件。</string>
+
+    <string name="message_tutorial_combine_conditions_operator_or_step_5">現在為紅色目標新增第二個條件。
+        \n\n再建立一個圖像條件並擷取紅色目標。</string>
+
+    <string name="message_tutorial_combine_conditions_operator_or_step_6">這裡也一樣，紅色目標應該可見，所以預設設定是正確的。儲存此條件。</string>
+
+    <string name="message_tutorial_combine_conditions_operator_or_step_7">使用 OR 時，條件按順序檢查，一旦第一個符合就觸發事件，因此條件的順序很重要。\n\n紅色目標得分更高，所以我們希望它被優先檢查。點擊 « 按鈕將其移到藍色條件之前。</string>
+
+    <string name="message_tutorial_combine_conditions_operator_or_step_8">現在紅色目標會被優先檢查。\n\n兩個條件之間的是運算子，它決定條件如何組合。點擊它進行修改。</string>
+
+    <string name="message_tutorial_combine_conditions_operator_or_step_secondary_8">條件運算子選擇器</string>
+
+    <string name="message_tutorial_combine_conditions_operator_or_step_9">此開關用於選擇兩個條件之間的運算子：\n• AND：僅當兩個條件都滿足時，事件才會觸發。\n• OR：只要其中一個條件滿足，事件就會觸發。\n\nAND 是預設運算子，但我們的目標從不需要同時可見。選擇 OR，然後點擊「完成」和返回按鈕，回到事件對話框。</string>
+
+    <string name="message_tutorial_combine_conditions_operator_or_step_10">現在開啟「動作」部分，建立一個新的點擊動作。</string>
+
+    <string name="message_tutorial_combine_conditions_operator_or_step_11">我們想點擊觸發事件的目標。選擇位置類型「依條件」，然後選擇「第一個偵測到的」。使用 OR 時，符合條件之後的條件不會被檢查，因此 Klick\'r 會點擊符合目標的位置。\n\n完成後，儲存點擊動作，然後儲存事件和情境，並返回遊戲。</string>
+
+    <string name="message_tutorial_combine_conditions_operator_or_step_12">啟動你的情境並開始遊戲以獲勝！
+        \n\n如果無效，請檢查你的條件是否正確擷取，以及點擊時長是否設定為 1ms。</string>
+
+    <string name="message_tutorial_combine_conditions_operator_or_step_13">恭喜！你已學會使用 OR 運算子，也明白了為什麼條件優先級很重要。透過將紅色條件排在第一位，當兩個目標同時可見時，Klick\'r 始終優先選擇得分更高的目標。</string>
+
+</resources>
