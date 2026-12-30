@@ -128,7 +128,7 @@ class ProcessingTests {
      * Second frame: The 2nd event is detected, disables itself and enables the 1st one.
      * Repeat that twice and check events states each time.
      *
-     * Unit test for [#501](https://github.com/Nain57/Smart-AutoClicker/issues/501)
+     * Unit test for [#501](https://github.com/yanguin/AutoClicker/issues/501)
      */
     @Test
     fun `Event ordering is kept after changing event enabled states`() = runTest {
@@ -392,7 +392,7 @@ class ProcessingTests {
      * Use case: 2 image events, all enabled. Both should not be detected. First one is present on the frame, second is not
      * Expected behaviour: First one should not be fulfilled, second one should
      *
-     * Unit test for [#551](https://github.com/Nain57/Smart-AutoClicker/issues/551)
+     * Unit test for [#551](https://github.com/yanguin/AutoClicker/issues/551)
      */
     @Test
     fun `isAbsent ImageConditions should be triggered when not detected`() = runTest {

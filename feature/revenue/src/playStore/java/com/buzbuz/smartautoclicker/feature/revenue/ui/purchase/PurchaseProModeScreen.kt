@@ -130,7 +130,7 @@ private fun PurchaseCheckState.toResultText(): String? =
         PurchaseCheckState.IDLE, PurchaseCheckState.CHECKING -> null
     }
 
-private const val GITHUB_URL = "https://github.com/Nain57/Smart-AutoClicker"
+private const val GITHUB_URL = "https://github.com/yanguin/AutoClicker"
 
 @ComponentPreviews
 @Composable

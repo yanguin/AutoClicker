@@ -1,0 +1,105 @@
+# Copyright (C) 2026 Kevin Buzeau
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program.  If not, see <http://www.gnu.org/licenses/>.
+
+name: Auto Push Release Tag
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'smartautoclicker/build.gradle.kts'
+  workflow_dispatch:
+    inputs:
+      tag_name:
+        description: 'Tag to create, push and publish (e.g. recognition-models-1.0.0)'
+        required: true
+        default: 'recognition-models-1.0.0'
+      build_ocr_models:
+        description: 'Build OCR language packs and attach them to the release'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  push-tag:
+    name: Create, push tag and publish release
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Resolve tag name
+        id: tag
+        shell: bash
+        run: |
+          if [[ "${{ github.event_name }}" == "push" ]]; then
+            version="$(grep -oP 'versionName\s*=\s*"\K[^"]+' smartautoclicker/build.gradle.kts | head -n 1)"
+            if [[ -z "$version" ]]; then
+              echo "versionName not found in smartautoclicker/build.gradle.kts" >&2
+              exit 1
+            fi
+            tag="v${version}"
+          else
+            tag="${{ inputs.tag_name }}"
+          fi
+          echo "name=$tag" >> "$GITHUB_OUTPUT"
+          echo "Resolved tag: $tag"
+
+      - name: Push tag if missing on remote
+        shell: bash
+        run: |
+          tag="${{ steps.tag.outputs.name }}"
+          if git ls-remote --exit-code --tags origin "refs/tags/$tag" >/dev/null 2>&1; then
+            echo "Tag $tag already exists on remote; skipping push."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git tag -a "$tag" -m "Release $tag"
+            git push origin "refs/tags/$tag"
+          fi
+
+      - name: Set up Python
+        if: github.event_name == 'workflow_dispatch' && inputs.build_ocr_models == true
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build OCR language packs
+        if: github.event_name == 'workflow_dispatch' && inputs.build_ocr_models == true
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          pip install --no-deps paddle2onnx==2.1.0
+          pip install -r scripts/ocr-models/requirements.txt
+          python scripts/ocr-models/build_models.py --output output --mode language_pack
+          mkdir -p dist
+          find output/rec -maxdepth 1 -name '*.zip' -exec cp {} dist/ \;
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.tag.outputs.name }}
+          name: ${{ steps.tag.outputs.name }}
+          files: dist/*
+          fail_on_unmatched_files: false
+          make_latest: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
